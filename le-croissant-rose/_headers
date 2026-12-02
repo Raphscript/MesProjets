@@ -1,0 +1,12 @@
+# Réglages de cache pour Cloudflare Pages (ne pas modifier)
+/css/*
+  Cache-Control: public, max-age=604800
+/js/*
+  Cache-Control: public, max-age=86400
+/images/*
+  Cache-Control: public, max-age=2592000
+/images/photos.js
+  Cache-Control: public, max-age=3600
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
