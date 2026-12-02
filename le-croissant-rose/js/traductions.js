@@ -82,8 +82,8 @@ window.TRADUCTIONS = {
       intro: "Sucré ou salé, sur place ou à emporter. Un aperçu de la carte, et toutes les boissons juste en dessous.",
       price: "Prix",
       photoSoon: "Photo à venir",
-      note: "Prix des boissons relevés sur la carte du café. Prix des plats : [À COMPLÉTER]",
-      full: "Voir toute la carte des boissons"
+      note: "Tous les prix sont ceux de la carte du café, service compris.",
+      full: "Voir toute la carte : sandwichs et boissons"
     },
     lieu: {
       eyebrow: "L’adresse",
@@ -92,6 +92,22 @@ window.TRADUCTIONS = {
       tag1: "Terrasse couverte",
       tag2: "Sur place ou à emporter",
       tag3: "Centre historique"
+    },
+    faq: {
+      eyebrow: "Questions fréquentes",
+      title: "Vos questions",
+      q1: "Où se trouve le Croissant Rose ?",
+      a1: "Au 24 rue Jean Ossola, 06130 Grasse, dans le centre historique.",
+      q2: "Quels sont les horaires d’ouverture ?",
+      a2: "Du lundi au samedi, de 6h30 à 18h. Le café est fermé le dimanche.",
+      q3: "Peut-on manger sur place ?",
+      a3: "Oui, en terrasse couverte. Tout peut aussi être emporté : sandwichs, paninis, wraps, salades, viennoiseries et boissons.",
+      q4: "Combien coûte un sandwich ?",
+      a4: "Les sandwichs commencent à 4,20 € (jambon beurre, fromage beurre, saucisson beurre). Le panini est à 5,50 €, le pan-bagnat à 5,80 € et le wrap à 7 €.",
+      q5: "Combien coûte un café ?",
+      a5: "Le café est à 1,70 €, le cappuccino à 4,00 € et le café gourmand (café, boule de glace et douceurs du jour) à 7,50 €.",
+      q6: "Le site existe-t-il en anglais ?",
+      a6: "Oui : le bouton EN, en haut de la page, affiche tout le site et la carte en anglais."
     },
     reviews: {
       eyebrow: "Avis Google",
@@ -107,7 +123,6 @@ window.TRADUCTIONS = {
       hours: "Horaires",
       today: "Aujourd'hui",
       closed: "Fermé",
-      confirm: "[À CONFIRMER] Horaires en cours de vérification.",
       address: "Adresse",
       addressNote: "Centre historique de Grasse",
       phone: "Téléphone",
@@ -120,8 +135,7 @@ window.TRADUCTIONS = {
     footer: {
       tagline: "Café & snack sucré-salé, centre historique de Grasse.",
       follow: "Instagram",
-      instagram: "[À COMPLÉTER]",
-      legal: "Mentions légales [À COMPLÉTER]",
+      legal: "Mentions légales",
       madeBy: "Site réalisé par Raph",
       top: "Haut de page"
     },
@@ -201,8 +215,8 @@ window.TRADUCTIONS = {
       intro: "Sweet or savoury, eat in or take away. A taste of the menu, with every drink just below.",
       price: "Price",
       photoSoon: "Photo coming soon",
-      note: "Drink prices taken from the café’s menu. Food prices: [À COMPLÉTER]",
-      full: "See the full drinks menu"
+      note: "All prices are those of the café’s menu, service included.",
+      full: "See the full menu: sandwiches and drinks"
     },
     lieu: {
       eyebrow: "Where we are",
@@ -211,6 +225,22 @@ window.TRADUCTIONS = {
       tag1: "Covered terrace",
       tag2: "Eat in or take away",
       tag3: "Historic centre"
+    },
+    faq: {
+      eyebrow: "FAQ",
+      title: "Your questions",
+      q1: "Where is Le Croissant Rose?",
+      a1: "At 24 rue Jean Ossola, 06130 Grasse, in the historic centre.",
+      q2: "What are the opening hours?",
+      a2: "Monday to Saturday, 6:30 am to 6 pm. The café is closed on Sundays.",
+      q3: "Can we eat in?",
+      a3: "Yes, on the covered terrace. Everything is also available to take away: sandwiches, paninis, wraps, salads, pastries and drinks.",
+      q4: "How much is a sandwich?",
+      a4: "Sandwiches start at €4.20 (ham & butter, cheese & butter, saucisson & butter). The panini is €5.50, the pan-bagnat €5.80 and the wrap €7.",
+      q5: "How much is a coffee?",
+      a5: "An espresso is €1.70, a cappuccino €4.00 and the café gourmand (coffee, a scoop of ice cream and sweets of the day) €7.50.",
+      q6: "Is the website available in English?",
+      a6: "Yes: the EN button at the top of the page shows the whole website and menu in English."
     },
     reviews: {
       eyebrow: "Google reviews",
@@ -226,7 +256,6 @@ window.TRADUCTIONS = {
       hours: "Opening hours",
       today: "Today",
       closed: "Closed",
-      confirm: "[À CONFIRMER] Opening hours being checked.",
       address: "Address",
       addressNote: "Historic centre of Grasse",
       phone: "Phone",
@@ -239,8 +268,7 @@ window.TRADUCTIONS = {
     footer: {
       tagline: "Sweet & savoury café, historic centre of Grasse.",
       follow: "Instagram",
-      instagram: "[À COMPLÉTER]",
-      legal: "Legal notice [À COMPLÉTER]",
+      legal: "Legal notice",
       madeBy: "Website by Raph",
       top: "Back to top"
     },

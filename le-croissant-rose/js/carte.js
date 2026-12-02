@@ -21,8 +21,8 @@ window.CARTE = [
       en: "Croissant, pain au chocolat and a cappuccino on the terrace."
     },
     produits: [
-      { nom: { fr: "Croissant", en: "Croissant" }, prix: "[À COMPLÉTER]" },
-      { nom: { fr: "Pain au chocolat", en: "Pain au chocolat" }, prix: "[À COMPLÉTER]" },
+      { nom: { fr: "Café crème", en: "Café crème" }, prix: "3,20 €" },
+      { nom: { fr: "Chocolat chaud", en: "Hot chocolate" }, prix: "3,80 €" },
       { nom: { fr: "Café gourmand (café, glace, douceurs du jour)", en: "Café gourmand (coffee, ice cream, sweets of the day)" }, prix: "7,50 €" }
     ]
   },
@@ -35,22 +35,23 @@ window.CARTE = [
       en: "Filled baguettes, hot paninis and wraps, to eat in or take away."
     },
     produits: [
-      { nom: { fr: "Panini", en: "Panini" }, prix: "4,50 € [À CONFIRMER]" },
-      { nom: { fr: "Sandwich baguette", en: "Baguette sandwich" }, prix: "[À COMPLÉTER]" },
-      { nom: { fr: "Wrap", en: "Wrap" }, prix: "[À COMPLÉTER]" }
+      { nom: { fr: "Jambon beurre", en: "Ham & butter baguette" }, prix: "4,20 €" },
+      { nom: { fr: "Club poulet", en: "Chicken club" }, prix: "4,80 €" },
+      { nom: { fr: "Pan-bagnat", en: "Pan-bagnat (Niçoise sandwich)" }, prix: "5,80 €" },
+      { nom: { fr: "Panini", en: "Panini" }, prix: "5,50 €" }
     ]
   },
   {
     id: "salades",
     photo: "salades",
-    titre: { fr: "Salades", en: "Salads" },
+    titre: { fr: "Wraps & salades", en: "Wraps & salads" },
     description: {
-      fr: "Salades fraîches préparées pour le midi : poulet, jambon cru…",
-      en: "Fresh salads for lunch: chicken, cured ham…"
+      fr: "Wraps garnis et salades fraîches préparées pour le midi.",
+      en: "Filled wraps and fresh salads made for lunch."
     },
     produits: [
-      { nom: { fr: "Salade poulet", en: "Chicken salad" }, prix: "[À COMPLÉTER]" },
-      { nom: { fr: "Salade jambon cru", en: "Cured ham salad" }, prix: "[À COMPLÉTER]" }
+      { nom: { fr: "Wrap", en: "Wrap" }, prix: "7,00 €" },
+      { nom: { fr: "Salades du jour : poulet, jambon cru…", en: "Salads of the day: chicken, cured ham…" }, prix: "" }
     ]
   },
   {
@@ -100,8 +101,37 @@ window.CARTE = [
   }
 ];
 
-/* --- La carte complète des boissons (section « Toute la carte ») --- */
+/* --- La carte complète (section « Voir toute la carte ») : sandwichs puis boissons --- */
 window.CARTE_BOISSONS = [
+  {
+    titre: { fr: "Sandwichs", en: "Sandwiches" },
+    produits: [
+      ["Jambon beurre", "Ham & butter", "4,20 €"],
+      ["Fromage beurre", "Cheese & butter", "4,20 €"],
+      ["Saucisson beurre", "Saucisson & butter", "4,20 €"],
+      ["Jambon gruyère", "Ham & gruyère", "4,80 €"],
+      ["Jambon cru beurre", "Cured ham & butter", "4,80 €"],
+      ["Club jambon", "Ham club", "4,80 €"],
+      ["Club thon", "Tuna club", "4,80 €"],
+      ["Club poulet", "Chicken club", "4,80 €"],
+      ["Provençal : salade, mozzarella, tomates confites, olives", "Provençal: lettuce, mozzarella, sun-dried tomatoes, olives", "4,80 €"],
+      ["Montagnard : salade, jambon cru, chèvre, noix", "Mountain: lettuce, cured ham, goat cheese, walnuts", "4,80 €"],
+      ["Rustique trois fromages : salade, tomate, mozzarella, gruyère, chèvre", "Rustic three cheeses: lettuce, tomato, mozzarella, gruyère, goat cheese", "4,80 €"],
+      ["Rustique jambon cru : salade, tomate, mozzarella, basilic, jambon cru", "Rustic cured ham: lettuce, tomato, mozzarella, basil, cured ham", "4,80 €"],
+      ["Pan-bagnat : salade, tomate, œuf, thon, concombre, poivron, oignon, olives", "Pan-bagnat: lettuce, tomato, egg, tuna, cucumber, pepper, onion, olives", "5,80 €"]
+    ]
+  },
+  {
+    titre: { fr: "Paninis & wraps", en: "Paninis & wraps" },
+    note: {
+      fr: "Panini tomate, mozzarella, basilic, et au choix : 3 fromages, poulet, jambon, saucisse, steak ou végétarien.",
+      en: "Tomato, mozzarella and basil panini, with your choice of: 3 cheeses, chicken, ham, sausage, steak or vegetarian."
+    },
+    produits: [
+      ["Panini", "Panini", "5,50 €"],
+      ["Wrap", "Wrap", "7,00 €"]
+    ]
+  },
   {
     titre: { fr: "Boissons chaudes", en: "Hot drinks" },
     produits: [

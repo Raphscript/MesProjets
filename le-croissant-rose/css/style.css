@@ -847,3 +847,13 @@ address { font-style: normal; }
 }
 
 .mobile-bar { background: rgba(22,18,20,.94); }
+
+/* FAQ */
+.faq__inner { max-width: 900px; }
+.faq__liste { display: flex; flex-direction: column; border-top: 1px solid rgba(22,18,20,.12); }
+.faq__item { border-bottom: 1px solid rgba(22,18,20,.12); }
+.faq__item summary { cursor: pointer; list-style: none; padding: 18px 40px 18px 0; position: relative; font-family: var(--font-titre); font-weight: 700; font-size: 1.08rem; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after { content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-size: 1.5rem; font-weight: 500; color: var(--rose-fonce); transition: transform .3s; }
+.faq__item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+.faq__item p { padding: 0 0 18px; color: var(--brun-doux); max-width: 65ch; }

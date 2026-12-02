@@ -10,13 +10,11 @@
    - Les jours sont numérotés comme en informatique :
      0 = dimanche, 1 = lundi, 2 = mardi ... 6 = samedi.
 
-   [À CONFIRMER] avec le gérant : la fiche Google indique
-   6h30–18h, l'office de tourisme indique 7h30–20h.
-   Quand c'est confirmé, passer « aConfirmer » à false.
+   Horaires repris de la fiche Google (6h30–18h, fermé le dimanche).
    ========================================================= */
 
 window.HORAIRES = {
-  aConfirmer: true,
+  aConfirmer: false,
 
   // Fuseau horaire du café (ne pas changer) : un touriste qui
   // consulte le site depuis New York voit quand même l'heure de Grasse.

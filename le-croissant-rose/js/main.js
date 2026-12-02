@@ -223,6 +223,7 @@
     if (!grid) return;
     grid.innerHTML = CARTE.map(function (cat, i) {
       var items = cat.produits.map(function (p) {
+        if (!p.prix) return '<li><span>' + rich(p.nom[lang] || p.nom.fr) + '</span></li>';
         return '<li><span>' + rich(p.nom[lang] || p.nom.fr) + '</span><span class="menu-card__dots" aria-hidden="true"></span>' +
           '<span class="menu-card__price"><span class="sr-only">' + escapeHTML(t("menu.price")) + " : </span>" + rich(p.prix) + "</span></li>";
       }).join("");
