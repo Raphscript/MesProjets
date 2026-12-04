@@ -44,14 +44,16 @@ window.CARTE = [
   {
     id: "salades",
     photo: "salades",
-    titre: { fr: "Wraps & salades", en: "Wraps & salads" },
+    titre: { fr: "Salades & wraps", en: "Salads & wraps" },
     description: {
-      fr: "Wraps garnis et salades fraîches préparées pour le midi.",
-      en: "Filled wraps and fresh salads made for lunch."
+      fr: "Six salades à 8 € sur une base salade, tomates, œufs et olives, et des wraps garnis.",
+      en: "Six salads at €8 on a base of lettuce, tomatoes, eggs and olives, plus filled wraps."
     },
     produits: [
-      { nom: { fr: "Wrap", en: "Wrap" }, prix: "7,00 €" },
-      { nom: { fr: "Salades du jour : poulet, jambon cru…", en: "Salads of the day: chicken, cured ham…" }, prix: "" }
+      { nom: { fr: "La Niçoise", en: "La Niçoise" }, prix: "8,00 €" },
+      { nom: { fr: "La Cheesy Love", en: "La Cheesy Love" }, prix: "8,00 €" },
+      { nom: { fr: "La Poulette gourmande", en: "La Poulette gourmande" }, prix: "8,00 €" },
+      { nom: { fr: "Wrap", en: "Wrap" }, prix: "7,00 €" }
     ]
   },
   {
@@ -130,6 +132,21 @@ window.CARTE_BOISSONS = [
     produits: [
       ["Panini", "Panini", "5,50 €"],
       ["Wrap", "Wrap", "7,00 €"]
+    ]
+  },
+  {
+    titre: { fr: "Salades", en: "Salads" },
+    note: {
+      fr: "Toutes nos salades sont à 8,00 €, sur une base salade, tomates, œufs et olives.",
+      en: "All our salads are €8.00, on a base of lettuce, tomatoes, eggs and olives."
+    },
+    produits: [
+      ["La Parisienne : emmental, jambon blanc", "La Parisienne: emmental, cooked ham", "8,00 €"],
+      ["L’Italienne : mozzarella, jambon cru, basilic", "L’Italienne: mozzarella, cured ham, basil", "8,00 €"],
+      ["La Cheesy Love : mozzarella, emmental, chèvre, croûtons, noix, tomates confites, herbes de Provence", "La Cheesy Love: mozzarella, emmental, goat cheese, croutons, walnuts, sun-dried tomatoes, herbes de Provence", "8,00 €"],
+      ["La Poulette gourmande : emmental, poulet", "La Poulette gourmande: emmental, chicken", "8,00 €"],
+      ["La Provençale : mozzarella, tomates confites", "La Provençale: mozzarella, sun-dried tomatoes", "8,00 €"],
+      ["La Niçoise : thon, concombre, poivron, oignon, anchois", "La Niçoise: tuna, cucumber, pepper, onion, anchovies", "8,00 €"]
     ]
   },
   {
