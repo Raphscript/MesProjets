@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://le-croissant-rose.fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://le-croissant-rose.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://le-croissant-rose.fr/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://le-croissant-rose.fr/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://le-croissant-rose.fr/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://le-croissant-rose.fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://le-croissant-rose.fr/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://le-croissant-rose.fr/"/>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+</urlset>
