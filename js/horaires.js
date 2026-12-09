@@ -33,6 +33,10 @@ window.HORAIRES = {
   // Découpage de la journée pour la rubrique « En ce moment ».
   // Avant "midi" = le matin ; entre "midi" et "apresMidi" = le midi ;
   // après "apresMidi" = l'après-midi.
+  // Fermetures exceptionnelles, au format "AAAA-MM-JJ".
+  // Le site les affiche tout seul jusqu'au jour J, puis les oublie.
+  fermetures: ["2026-12-25", "2026-12-26"],
+
   moments: {
     midi: "11:30",
     apresMidi: "14:30"

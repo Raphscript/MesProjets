@@ -857,3 +857,6 @@ address { font-style: normal; }
 .faq__item summary::after { content: "+"; position: absolute; right: 6px; top: 50%; transform: translateY(-50%); font-size: 1.5rem; font-weight: 500; color: var(--rose-fonce); transition: transform .3s; }
 .faq__item[open] summary::after { transform: translateY(-50%) rotate(45deg); }
 .faq__item p { padding: 0 0 18px; color: var(--brun-doux); max-width: 65ch; }
+
+/* Fermeture exceptionnelle */
+.hours__note { margin: 14px 0 0; padding: 10px 14px; border-radius: 12px; background: var(--rose-poudre); color: var(--rose-encre); font-weight: 600; font-size: .95rem; line-height: 1.4; }

@@ -61,8 +61,25 @@
     var min = parts.hour ? (+parts.hour % 24) * 60 + +parts.minute : d.getHours() * 60 + d.getMinutes();
     if (forced && /^\d{1,2}:\d{2}$/.test(forced)) min = toMin(forced);
     if (forcedDay && /^[0-6]$/.test(forcedDay)) day = +forcedDay;
-    return { day: day, min: min };
+    var date = "";
+    try { date = new Intl.DateTimeFormat("en-CA", { timeZone: H.fuseau, year: "numeric", month: "2-digit", day: "2-digit" }).format(d); }
+    catch (e) { date = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+    var forcedDate = params.get("date");
+    if (forcedDate && /^\d{4}-\d{2}-\d{2}$/.test(forcedDate)) {
+      date = forcedDate;
+      if (!forcedDay) day = new Date(forcedDate + "T12:00:00Z").getUTCDay();
+    }
+    return { day: day, min: min, date: date };
   }
+  function addDays(ymd, n) {
+    var d = new Date(ymd + "T12:00:00Z");
+    d.setUTCDate(d.getUTCDate() + n);
+    return d.toISOString().slice(0, 10);
+  }
+  function fermeExceptionnelle(ymd) { return (H.fermetures || []).indexOf(ymd) !== -1; }
+  function horairesDu(ymd, day) { return fermeExceptionnelle(ymd) ? null : H.jours[day]; }
+  // Produit de saison : affiché jusqu'à sa date « jusquAu » incluse.
+  function enSaison(jusqu) { return !jusqu || parisNow().date <= jusqu; }
   function fmtTime(hhmm) {
     var p = hhmm.split(":"), h = +p[0], m = p[1];
     if (lang === "fr") return h + "h" + (m === "00" ? "" : m);
@@ -73,7 +90,7 @@
 
   function status() {
     var now = parisNow();
-    var today = H.jours[now.day];
+    var today = horairesDu(now.date, now.day);
     var res = { now: now, open: false };
     if (today && now.min >= toMin(today.ouverture) && now.min < toMin(today.fermeture)) {
       res.open = true;
@@ -86,8 +103,8 @@
       return res;
     }
     for (var i = 1; i <= 7; i++) {
-      var dd = (now.day + i) % 7;
-      if (H.jours[dd]) { res.next = { offset: i, day: dd, time: H.jours[dd].ouverture }; break; }
+      var dd = (now.day + i) % 7, h = horairesDu(addDays(now.date, i), dd);
+      if (h) { res.next = { offset: i, day: dd, time: h.ouverture }; break; }
     }
     return res;
   }
@@ -222,7 +239,7 @@
     var grid = $("[data-menu-grid]");
     if (!grid) return;
     grid.innerHTML = CARTE.map(function (cat, i) {
-      var items = cat.produits.map(function (p) {
+      var items = cat.produits.filter(function (p) { return enSaison(p.jusquAu); }).map(function (p) {
         if (!p.prix) return '<li><span>' + rich(p.nom[lang] || p.nom.fr) + '</span></li>';
         return '<li><span>' + rich(p.nom[lang] || p.nom.fr) + '</span><span class="menu-card__dots" aria-hidden="true"></span>' +
           '<span class="menu-card__price"><span class="sr-only">' + escapeHTML(t("menu.price")) + " : </span>" + rich(p.prix) + "</span></li>";
@@ -273,7 +290,7 @@
     if (!box || !window.CARTE_BOISSONS) return;
     box.innerHTML = window.CARTE_BOISSONS.map(function (cat) {
       var note = cat.note ? '<p class="carte-complete__note">' + escapeHTML(cat.note[lang] || cat.note.fr) + "</p>" : "";
-      var items = cat.produits.map(function (p) {
+      var items = cat.produits.filter(function (p) { return enSaison(p[3]); }).map(function (p) {
         return '<li><span>' + escapeHTML(lang === "en" ? p[1] : p[0]) + '</span><span class="menu-card__dots" aria-hidden="true"></span><span class="menu-card__price">' + rich(p[2]) + "</span></li>";
       }).join("");
       return '<div class="carte-complete__cat"><h3>' + escapeHTML(cat.titre[lang] || cat.titre.fr) + "</h3>" + note + '<ul class="menu-card__list">' + items + "</ul></div>";
@@ -304,6 +321,20 @@
     }).join("");
     var c = $("[data-hours-confirm]");
     if (c) c.hidden = !H.aConfirmer;
+    var note = $("[data-hours-note]");
+    if (note) {
+      var auj = parisNow().date;
+      var aVenir = (H.fermetures || []).filter(function (d) { return d >= auj; }).sort();
+      if (aVenir.length) {
+        var fmt = new Intl.DateTimeFormat(lang === "en" ? "en-GB" : "fr-FR", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
+        var dates = aVenir.map(function (d) { return fmt.format(new Date(d + "T12:00:00Z")); });
+        var liste = dates.length > 1 ? dates.slice(0, -1).join(", ") + (lang === "en" ? " and " : " et ") + dates[dates.length - 1] : dates[0];
+        note.textContent = t("infos.exceptional", { dates: liste });
+        note.hidden = false;
+      } else {
+        note.hidden = true;
+      }
+    }
   }
 
   /* ---------- 6. Langue ---------- */

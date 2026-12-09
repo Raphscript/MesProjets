@@ -80,6 +80,7 @@ window.CARTE = [
       en: "Draught beer or a glass of Provence rosé on the terrace."
     },
     produits: [
+      { nom: { fr: "Vin chaud (jusqu’à fin décembre)", en: "Mulled wine (until the end of December)" }, prix: "4,20 €", jusquAu: "2026-12-31" },
       { nom: { fr: "Pression 25 cl", en: "Draught beer 25 cl" }, prix: "3,50 €" },
       { nom: { fr: "Pinte 50 cl", en: "Pint 50 cl" }, prix: "6,80 €" },
       { nom: { fr: "Verre de vin 15 cl", en: "Glass of wine 15 cl" }, prix: "4,00 €" },
@@ -150,6 +151,26 @@ window.CARTE_BOISSONS = [
     ]
   },
   {
+    titre: { fr: "Snack", en: "Snacks" },
+    note: {
+      fr: "Premier prix à emporter, second prix sur place.",
+      en: "First price to take away, second price to eat in."
+    },
+    produits: [
+      ["Pizza, la part", "Slice of pizza", "3,00 € / 3,50 €"],
+      ["Quiche lorraine", "Quiche lorraine", "4,20 € / 4,80 €"],
+      ["Tarte aux poireaux", "Leek tart", "4,20 € / 4,80 €"],
+      ["Quiche du jour", "Quiche of the day", "4,20 € / 4,80 €"],
+      ["Croque-monsieur", "Croque-monsieur (toasted ham & cheese)", "4,20 € / 4,80 €"],
+      ["Croque-saumon", "Salmon croque", "4,80 € / 5,50 €"],
+      ["Croque salade", "Croque-monsieur with salad", "7,80 € / 9,00 €"],
+      ["Croque-saumon salade", "Salmon croque with salad", "8,20 € / 9,40 €"],
+      ["Petites frites", "Small fries", "3,50 € / 4,00 €"],
+      ["Grandes frites", "Large fries", "4,50 € / 5,00 €"],
+      ["Saucisses frites", "Sausages & fries", "6,00 € / 7,50 €"]
+    ]
+  },
+  {
     titre: { fr: "Boissons chaudes", en: "Hot drinks" },
     produits: [
       ["Café", "Espresso", "1,70 €"],
@@ -197,6 +218,7 @@ window.CARTE_BOISSONS = [
       en: "Rosé Côtes de Provence AOP · White Chardonnay, Pays d’Oc IGP · Red Côtes du Rhône AOP"
     },
     produits: [
+      ["Vin chaud (jusqu’à fin décembre)", "Mulled wine (until the end of December)", "4,20 €", "2026-12-31"],
       ["Verre 15 cl", "Glass 15 cl", "4,00 €"],
       ["Verre de prosecco 15 cl", "Glass of prosecco 15 cl", "4,50 €"],
       ["Pichet 25 cl", "Carafe 25 cl", "6,80 €"],

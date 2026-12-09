@@ -15,7 +15,7 @@ window.TRADUCTIONS = {
   fr: {
     meta: {
       title: "Le Croissant Rose – Café & snack au cœur de Grasse",
-      description: "Café et snack sucré-salé dans le centre historique de Grasse : viennoiseries, sandwichs, paninis, salades, tartes et bière pression. Terrasse couverte, sur place ou à emporter. 4,6/5 sur Google."
+      description: "Café et snack sucré-salé dans le centre historique de Grasse : viennoiseries, sandwichs, paninis, salades, quiches, croque-monsieur, frites et bière pression. Terrasse couverte, sur place ou à emporter. 4,6/5 sur Google."
     },
     skip: "Aller au contenu",
     nav: {
@@ -83,7 +83,8 @@ window.TRADUCTIONS = {
       price: "Prix",
       photoSoon: "Photo à venir",
       note: "Tous les prix sont ceux de la carte du café, service compris.",
-      full: "Voir toute la carte : sandwichs et boissons"
+      full: "Voir toute la carte : sandwichs, snacks et boissons",
+      alcool: "L’abus d’alcool est dangereux pour la santé, à consommer avec modération."
     },
     lieu: {
       eyebrow: "L’adresse",
@@ -123,6 +124,7 @@ window.TRADUCTIONS = {
       hours: "Horaires",
       today: "Aujourd'hui",
       closed: "Fermé",
+      exceptional: "Fermeture exceptionnelle : {dates}.",
       address: "Adresse",
       addressNote: "Centre historique de Grasse",
       phone: "Téléphone",
@@ -148,7 +150,7 @@ window.TRADUCTIONS = {
   en: {
     meta: {
       title: "Le Croissant Rose – Café & snack in the heart of Grasse",
-      description: "Café and sweet & savoury snack bar in the historic centre of Grasse: pastries, sandwiches, paninis, salads, tarts and draught beer. Covered terrace, eat in or take away. Rated 4.6/5 on Google."
+      description: "Café and sweet & savoury snack bar in the historic centre of Grasse: pastries, sandwiches, paninis, salads, quiches, croque-monsieur, fries and draught beer. Covered terrace, eat in or take away. Rated 4.6/5 on Google."
     },
     skip: "Skip to content",
     nav: {
@@ -216,7 +218,8 @@ window.TRADUCTIONS = {
       price: "Price",
       photoSoon: "Photo coming soon",
       note: "All prices are those of the café’s menu, service included.",
-      full: "See the full menu: sandwiches and drinks"
+      full: "See the full menu: sandwiches, snacks and drinks",
+      alcool: "Alcohol abuse is dangerous for your health. Please drink responsibly."
     },
     lieu: {
       eyebrow: "Where we are",
@@ -256,6 +259,7 @@ window.TRADUCTIONS = {
       hours: "Opening hours",
       today: "Today",
       closed: "Closed",
+      exceptional: "Exceptionally closed: {dates}.",
       address: "Address",
       addressNote: "Historic centre of Grasse",
       phone: "Phone",
