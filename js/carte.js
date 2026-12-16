@@ -21,6 +21,7 @@ window.CARTE = [
       en: "Croissant, pain au chocolat and a cappuccino on the terrace."
     },
     produits: [
+      { nom: { fr: "Pour les fêtes : gaufres et sablés de Noël", en: "For the holidays: waffles and Christmas shortbread" }, prix: "", jusquAu: "2026-12-31" },
       { nom: { fr: "Café crème", en: "Café crème" }, prix: "3,20 €" },
       { nom: { fr: "Chocolat chaud", en: "Hot chocolate" }, prix: "3,80 €" },
       { nom: { fr: "Café gourmand (café, glace, douceurs du jour)", en: "Café gourmand (coffee, ice cream, sweets of the day)" }, prix: "7,50 €" }
@@ -31,8 +32,8 @@ window.CARTE = [
     photo: "sandwichs",
     titre: { fr: "Sandwichs, paninis & wraps", en: "Sandwiches, paninis & wraps" },
     description: {
-      fr: "Baguettes garnies, paninis chauds et wraps, sur place ou à emporter.",
-      en: "Filled baguettes, hot paninis and wraps, to eat in or take away."
+      fr: "Baguettes garnies, paninis chauds et wraps, sur place ou à emporter. Carte de fidélité : 8 sandwichs achetés, le 9e offert.",
+      en: "Filled baguettes, hot paninis and wraps, to eat in or take away. Loyalty card: buy 8 sandwiches, get the 9th free."
     },
     produits: [
       { nom: { fr: "Jambon beurre", en: "Ham & butter baguette" }, prix: "4,20 €" },
@@ -107,7 +108,24 @@ window.CARTE = [
 /* --- La carte complète (section « Voir toute la carte ») : sandwichs puis boissons --- */
 window.CARTE_BOISSONS = [
   {
+    titre: { fr: "Pour les fêtes", en: "Holiday specials" },
+    jusquAu: "2026-12-31",
+    note: {
+      fr: "Jusqu’à fin décembre.",
+      en: "Until the end of December."
+    },
+    produits: [
+      ["Vin chaud", "Mulled wine", "4,20 €"],
+      ["Gaufres", "Waffles", ""],
+      ["Sablés de Noël", "Christmas shortbread", ""]
+    ]
+  },
+  {
     titre: { fr: "Sandwichs", en: "Sandwiches" },
+    note: {
+      fr: "Carte de fidélité : 8 sandwichs achetés, le 9e offert.",
+      en: "Loyalty card: buy 8 sandwiches, get the 9th free."
+    },
     produits: [
       ["Jambon beurre", "Ham & butter", "4,20 €"],
       ["Fromage beurre", "Cheese & butter", "4,20 €"],
@@ -218,7 +236,6 @@ window.CARTE_BOISSONS = [
       en: "Rosé Côtes de Provence AOP · White Chardonnay, Pays d’Oc IGP · Red Côtes du Rhône AOP"
     },
     produits: [
-      ["Vin chaud (jusqu’à fin décembre)", "Mulled wine (until the end of December)", "4,20 €", "2026-12-31"],
       ["Verre 15 cl", "Glass 15 cl", "4,00 €"],
       ["Verre de prosecco 15 cl", "Glass of prosecco 15 cl", "4,50 €"],
       ["Pichet 25 cl", "Carafe 25 cl", "6,80 €"],

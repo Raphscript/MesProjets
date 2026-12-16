@@ -288,9 +288,10 @@
   function renderBoissons() {
     var box = $("[data-carte-boissons]");
     if (!box || !window.CARTE_BOISSONS) return;
-    box.innerHTML = window.CARTE_BOISSONS.map(function (cat) {
+    box.innerHTML = window.CARTE_BOISSONS.filter(function (cat) { return enSaison(cat.jusquAu); }).map(function (cat) {
       var note = cat.note ? '<p class="carte-complete__note">' + escapeHTML(cat.note[lang] || cat.note.fr) + "</p>" : "";
       var items = cat.produits.filter(function (p) { return enSaison(p[3]); }).map(function (p) {
+        if (!p[2]) return '<li><span>' + escapeHTML(lang === "en" ? p[1] : p[0]) + '</span></li>';
         return '<li><span>' + escapeHTML(lang === "en" ? p[1] : p[0]) + '</span><span class="menu-card__dots" aria-hidden="true"></span><span class="menu-card__price">' + rich(p[2]) + "</span></li>";
       }).join("");
       return '<div class="carte-complete__cat"><h3>' + escapeHTML(cat.titre[lang] || cat.titre.fr) + "</h3>" + note + '<ul class="menu-card__list">' + items + "</ul></div>";
