@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="fr" class="dir-b">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thé vert &amp; pivoine (DÉMO) · Maison Belhomme · Maquette B</title>
+<meta name="description" content="Maquette de fiche parfum de Maison Belhomme, direction B.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/b.css">
+</head>
+<body>
+<!--ICONES-->
+<!--ILLUSTRATIONS-->
+<!--#inclure entete-b.html-->
+
+<main id="contenu">
+  <section class="conteneur b-produit" aria-labelledby="t-produit">
+    <div class="b-produit__visuel">
+      <svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-the"/></svg>
+      <div class="flacon" role="img" aria-label="Photo du flacon à fournir">Flacon<br>photo à fournir</div>
+    </div>
+    <div class="b-produit__achat">
+      <p class="b-produit__n"><span>Registre n° 01</span><span>Frais · Floral</span></p>
+      <h1 id="t-produit">Thé vert &amp; pivoine <span class="demo">DÉMO</span></h1>
+      <p class="b-produit__marque"><span class="todo">À COMPLÉTER : marque</span> · Eau de parfum</p>
+      <p class="b-produit__odeur">Un thé vert frais, adouci par la pivoine. Discret au bureau, présent le soir.</p>
+      <div class="b-prix">
+        <span class="b-prix__montant" data-prix-affiche>00,00 €</span>
+        <span class="b-prix__unite" data-prix-unite>soit 00,00 € les 100 ml</span>
+      </div>
+      <form action="#" onsubmit="return false">
+        <fieldset class="choix" data-contenance>
+          <legend>Contenance</legend>
+          <label><input type="radio" name="contenance" data-prix="00,00 €" data-unite="soit 00,00 € les 100 ml"><span>30 ml</span></label>
+          <label><input type="radio" name="contenance" checked data-prix="00,00 €" data-unite="soit 00,00 € les 100 ml"><span>50 ml</span></label>
+          <label><input type="radio" name="contenance" data-prix="00,00 €" data-unite="soit 00,00 € les 100 ml"><span>100 ml</span></label>
+        </fieldset>
+        <button class="btn btn--plein" id="ajout-principal" type="submit">Ajouter au panier</button>
+      </form>
+      <ul class="b-infos">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-boutique"/></svg><span>Retrait gratuit à la boutique. <span class="todo">À COMPLÉTER : délai</span></span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-colis"/></svg><span>Livraison en France par la route. <span class="todo">À COMPLÉTER : coût</span></span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg><span>14 jours pour changer d’avis. <a href="#">Renoncer au contrat ici</a>.</span></li>
+      </ul>
+      <div class="b-conseil">
+        <p>Demander conseil à Maeva</p>
+        <a href="tel:+33493423038"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg>Appeler</a>
+        <a href="mailto:parfumerie.ambiancenature@gmail.com?subject=Conseil%20%3A%20Th%C3%A9%20vert%20%26%20pivoine"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>Écrire</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pyramide dans le temps : chaque étage dit quand on le sent. -->
+  <section class="section b-temps" aria-labelledby="t-temps">
+    <div class="conteneur">
+      <p class="surtitre">Sur la peau</p>
+      <h2 id="t-temps">Ce que vous sentirez, et quand.</h2>
+      <div class="frise">
+        <div class="frise__axe" aria-hidden="true"><span>0 min</span><span>15 min</span><span>1 h</span><span>3 h</span><span>6 h et plus</span></div>
+        <ol class="frise__bandes">
+          <li class="bande" style="--de: 1; --a: 3">
+            <span class="bande__quand">Les premières minutes</span>
+            <span class="bande__nom">Tête</span>
+            <span class="bande__notes">
+              <span class="bande__note"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-bergamote"/></svg>Bergamote</span>
+              <span class="bande__note"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-the"/></svg>Thé vert</span>
+            </span>
+          </li>
+          <li class="bande" style="--de: 2; --a: 5">
+            <span class="bande__quand">Après une heure</span>
+            <span class="bande__nom">Cœur</span>
+            <span class="bande__notes">
+              <span class="bande__note"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-pivoine"/></svg>Pivoine</span>
+              <span class="bande__note"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-jasmin"/></svg>Jasmin</span>
+            </span>
+          </li>
+          <li class="bande" style="--de: 3; --a: 6">
+            <span class="bande__quand">Ce qui reste le soir</span>
+            <span class="bande__nom">Fond</span>
+            <span class="bande__notes">
+              <span class="bande__note"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-vetiver"/></svg>Vétiver</span>
+              <span class="bande__note"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-bois"/></svg>Bois clairs</span>
+            </span>
+          </li>
+        </ol>
+      </div>
+      <p class="legende">Pyramide et durées DÉMO. Elles varient selon la peau ; les vraies viendront de la marque ou de Maeva.</p>
+    </div>
+  </section>
+
+  <section class="section b-reperes" aria-labelledby="t-reperes">
+    <div class="conteneur b-reperes__grille">
+      <div>
+        <p class="surtitre">Repères</p>
+        <h2 id="t-reperes">Ce qu’on vous dirait en boutique.</h2>
+      </div>
+      <dl>
+        <div><dt>Intensité</dt><dd>Légère à modérée<div class="b-graduation" role="img" aria-label="Intensité : 2 sur 5"><i class="plein"></i><i class="plein"></i><i></i><i></i><i></i></div></dd></div>
+        <div><dt>Tenue</dt><dd><span class="todo">À COMPLÉTER : tenue constatée</span></dd></div>
+        <div><dt>Saison</dt><dd>Printemps, été</dd></div>
+        <div><dt>Moment</dt><dd>La journée, le bureau</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section b-proches registre" aria-labelledby="t-proches">
+    <div class="conteneur">
+      <p class="surtitre">Si vous aimez Thé vert &amp; pivoine</p>
+      <h2 id="t-proches">Dans le même registre.</h2>
+      <ol class="lignes">
+        <li class="ligne">
+          <a class="ligne__lien" href="#" aria-label="Rose de mai, voir la fiche"></a>
+          <span class="ligne__n">02</span>
+          <h3 class="ligne__nom">Rose de mai <span class="demo">DÉMO</span></h3>
+          <p class="ligne__odeur"><strong>Même cœur floral.</strong> Plus présent, pour le soir.</p>
+          <p class="ligne__prix">00,00 €</p>
+        </li>
+        <li class="ligne">
+          <a class="ligne__lien" href="#" aria-label="Vétiver et bergamote, voir la fiche"></a>
+          <span class="ligne__n">03</span>
+          <h3 class="ligne__nom">Vétiver &amp; bergamote <span class="demo">DÉMO</span></h3>
+          <p class="ligne__odeur"><strong>Même ouverture fraîche.</strong> Avec un fond plus boisé.</p>
+          <p class="ligne__prix">00,00 €</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section b-compo" aria-labelledby="t-compo">
+    <div class="conteneur b-compo__grille">
+      <div>
+        <p class="surtitre">Composition et sécurité</p>
+        <h2 id="t-compo">Tout ce qui figure sur l’étiquette.</h2>
+      </div>
+      <div>
+        <details class="repli" open>
+          <summary>Ingrédients (INCI)<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="repli__corps"><p><span class="todo">À COMPLÉTER : liste INCI fournie par la marque, recopiée en texte</span></p></div>
+        </details>
+        <details class="repli">
+          <summary>Allergènes<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="repli__corps"><p><span class="todo">À COMPLÉTER : allergènes à déclarer, liste du règlement UE 2023/1545</span></p></div>
+        </details>
+        <details class="repli">
+          <summary>Précautions d’emploi<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="repli__corps"><p><span class="todo">À COMPLÉTER : précautions et pictogrammes de l’emballage</span></p></div>
+        </details>
+        <details class="repli">
+          <summary>Fabricant et personne responsable<svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div class="repli__corps"><p><strong>Personne responsable :</strong> <span class="todo">À COMPLÉTER</span><br><strong>Pays de fabrication :</strong> <span class="todo">À COMPLÉTER</span></p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="barre-achat" data-barre-achat aria-hidden="true">
+  <div>
+    <p class="barre-achat__nom">Thé vert &amp; pivoine</p>
+    <p class="barre-achat__prix">50 ml · <span data-prix-affiche>00,00 €</span></p>
+  </div>
+  <a class="btn" href="#ajout-principal" tabindex="-1">Ajouter</a>
+</div>
+
+<!--#inclure pied.html-->
+<script src="assets/maquette.js" defer></script>
+</body>
+</html>

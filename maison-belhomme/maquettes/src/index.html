@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr" class="dir-a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction artistique · Maison Belhomme</title>
+<meta name="description" content="Étape 2 : deux directions artistiques pour la boutique en ligne de Maison Belhomme, à valider.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/a.css">
+<style>
+  .som { padding-block: clamp(40px, 7vw, 96px); }
+  .som h1 { font-size: clamp(2.2rem, 5vw, 4rem); font-weight: 480; max-width: 18ch; margin-bottom: 18px; }
+  .som h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin-bottom: 18px; }
+  .som section { border-top: 1px solid var(--encre); padding-block: 36px 48px; }
+  .som p, .som li { max-width: 66ch; }
+  .chapo { font: 400 1.2rem/1.5 var(--titre); color: var(--encre-douce); max-width: 52ch; }
+  .dirs { display: grid; gap: 28px; }
+  .dir { border: 1px solid var(--encre); padding: 22px; display: grid; gap: 12px; align-content: start; }
+  .dir h3 { font-size: 1.6rem; font-weight: 500; }
+  .dir__badge { font: 600 0.75rem/1 var(--texte); letter-spacing: .06em; background: var(--accent); color: #fff; padding: 5px 7px 4px; justify-self: start; border-radius: 2px; }
+  .dir__badge--b { background: var(--encre); }
+  .dir ul { margin: 0; padding-left: 1.1em; }
+  .dir__liens { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+  .dir--b h3 { font-family: "Gloock", serif; font-weight: 400; }
+  @media (min-width: 900px) { .dirs { grid-template-columns: 1fr 1fr; } }
+  .nuancier { display: grid; gap: 16px; list-style: none; padding: 0; margin: 0; }
+  .teinte { display: grid; grid-template-columns: 84px 1fr; gap: 16px; align-items: start; }
+  .teinte__pastille { width: 84px; height: 84px; border: 1px solid var(--encre); }
+  .teinte h3 { font-size: 1.25rem; font-weight: 500; margin-bottom: 4px; }
+  .teinte p { font-size: 0.95rem; color: var(--encre-douce); margin: 0; }
+  .teinte .reco { font: 600 0.72rem/1 var(--texte); letter-spacing: .06em; color: var(--accent); border: 1px solid currentColor; padding: 3px 5px 2px; margin-left: 6px; vertical-align: 2px; }
+  @media (min-width: 900px) { .nuancier { grid-template-columns: repeat(3, 1fr); } }
+  .familles { display: flex; flex-wrap: wrap; gap: 8px 20px; list-style: none; padding: 0; margin: 14px 0 0; }
+  .familles li { display: inline-flex; gap: 8px; align-items: center; }
+  .familles i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+  .herbier { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0; list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--filet); border-left: 1px solid var(--filet); }
+  .herbier li { border-right: 1px solid var(--filet); border-bottom: 1px solid var(--filet); padding: 14px; text-align: center; font: italic 400 0.95rem/1.2 var(--titre); color: var(--encre-douce); }
+  .herbier .ill { width: 100%; height: auto; max-width: 140px; margin: 0 auto 6px; color: var(--encre); }
+  @media (min-width: 700px) { .herbier { grid-template-columns: repeat(5, 1fr); } }
+  .sceau-demo { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; }
+  .sceau-demo .sceau { width: 180px; margin: 0; }
+  .polices { display: grid; gap: 20px; }
+  .police { border-top: 1px solid var(--filet); padding-top: 14px; }
+  .police__ex { font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.1; margin: 4px 0 6px; }
+  @media (min-width: 900px) { .polices { grid-template-columns: repeat(3, 1fr); } }
+  .mesures { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  .mesures th, .mesures td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--filet); vertical-align: top; }
+  .mesures th { font-weight: 600; }
+  .tableau { overflow-x: auto; }
+  .questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+  .questions li { counter-increment: q; display: grid; grid-template-columns: 2.2rem 1fr; padding: 14px 0; border-bottom: 1px solid var(--filet); }
+  .questions li::before { content: counter(q) "."; font: 500 1.3rem/1.2 var(--titre); color: var(--accent); }
+</style>
+</head>
+<body>
+<!--ILLUSTRATIONS-->
+<aside class="bandeau-maquette" aria-label="À propos de cette maquette"><p>Maison Belhomme · étape 2, direction artistique · rien n’est publié, aucune ligne de code Shopify</p></aside>
+
+<main class="conteneur som" id="contenu">
+  <p class="surtitre">Étape 2 sur 7 · à valider</p>
+  <h1>Deux directions pour la boutique en ligne de Maison Belhomme.</h1>
+  <p class="chapo">Chaque direction montre l’accueil et la fiche parfum, en HTML statique. Les mêmes produits DÉMO, les mêmes textes : seule la direction change, pour comparer à contenu égal.</p>
+
+  <section aria-labelledby="t-dirs">
+    <h2 id="t-dirs">Les deux directions</h2>
+    <div class="dirs">
+      <article class="dir">
+        <span class="dir__badge">RECOMMANDÉE</span>
+        <h3>A · L’herbier</h3>
+        <p>Chaque parfum est présenté comme une planche botanique : le flacon, ses matières dessinées au trait, une légende sobre. Fraunces pour les titres, Instrument Sans pour le texte, accent rose de mai.</p>
+        <ul>
+          <li>Prolonge directement la carte de visite : couronne au trait, B noir, papier.</li>
+          <li>Calme et lisible : il laisse la place aux photos, quand elles arriveront.</li>
+          <li>La fiche parfum garde tout au même endroit : pyramide, repères, parfums proches, composition.</li>
+        </ul>
+        <div class="dir__liens">
+          <a class="btn" href="a-accueil.html">Accueil A</a>
+          <a class="btn btn--ligne" href="a-parfum.html">Fiche parfum A</a>
+        </div>
+      </article>
+      <article class="dir dir--b">
+        <span class="dir__badge dir__badge--b">VARIANTE</span>
+        <h3>B · Grand format</h3>
+        <p>Une seule matière à la fois, dessinée très grand et coupée par le bord de l’écran. Les parfums sont inscrits dans un registre, ligne par ligne. Gloock pour les titres, aplats mimosa.</p>
+        <ul>
+          <li>Plus affirmé, plus « affiche » : on le reconnaît de loin.</li>
+          <li>La pyramide devient une frise : on voit quand chaque note se sent.</li>
+          <li>Plus exigeant : les photos devront être très bonnes pour tenir à côté des aplats.</li>
+        </ul>
+        <div class="dir__liens">
+          <a class="btn" href="b-accueil.html">Accueil B</a>
+          <a class="btn btn--ligne" href="b-parfum.html">Fiche parfum B</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-accents">
+    <h2 id="t-accents">Trois accents, une fleur de Grasse chacun</h2>
+    <p>Papier <code>#F5F0E6</code> et encre <code>#1C1A17</code> (15,3:1) dans tous les cas. Un seul accent, utilisé avec parcimonie : liens au survol, surtitres, pastilles.</p>
+    <ul class="nuancier">
+      <li class="teinte">
+        <span class="teinte__pastille" style="background:#A3294F"></span>
+        <div><h3>Rose de mai <span class="reco">RECOMMANDÉ</span></h3><p><code>#A3294F</code> · 6,2:1 sur le papier, blanc dessus 7,0:1. Utilisable en texte, en bouton et en pastille. Doux sans être sucré.</p></div>
+      </li>
+      <li class="teinte">
+        <span class="teinte__pastille" style="background:#8F4A12"></span>
+        <div><h3>Jasmin</h3><p><code>#8F4A12</code>, l’ambre de l’absolue · 5,9:1 sur le papier, blanc dessus 6,7:1. Plus chaud, plus « matière première ».</p></div>
+      </li>
+      <li class="teinte">
+        <span class="teinte__pastille" style="background:#E4B21E"></span>
+        <div><h3>Mimosa</h3><p><code>#E4B21E</code> · 1,7:1 sur le papier : jamais en texte, seulement en aplat, avec l’encre dessus (8,8:1). Version texte <code>#6E5300</code>, 6,4:1. C’est l’accent de la direction B.</p></div>
+      </li>
+    </ul>
+    <p style="margin-top:22px">Teintes de famille, pour le repérage seulement (toujours accompagnées du nom de la famille) :</p>
+    <ul class="familles">
+      <li><i style="background:#5F7A55"></i>Frais</li>
+      <li><i style="background:#B9677D"></i>Floral</li>
+      <li><i style="background:#7B5E43"></i>Boisé</li>
+      <li><i style="background:#B07A3C"></i>Gourmand</li>
+      <li><i style="background:#8A3E2C"></i>Oriental</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="t-polices">
+    <h2 id="t-polices">Deux familles de caractères par direction</h2>
+    <div class="polices">
+      <div class="police"><p class="legende">A · titres</p><p class="police__ex" style="font-family:Fraunces">Rose de mai</p><p>Fraunces, variable. Licence SIL OFL 1.1, hébergée avec le site (67 Ko + 81 Ko pour l’italique).</p></div>
+      <div class="police"><p class="legende">B · titres</p><p class="police__ex" style="font-family:Gloock">Rose de mai</p><p>Gloock. Licence SIL OFL 1.1, hébergée avec le site (26 Ko). Pas d’italique : on n’en utilise donc jamais.</p></div>
+      <div class="police"><p class="legende">A et B · texte</p><p class="police__ex" style="font-family:'Instrument Sans'">Rose de mai</p><p>Instrument Sans, variable. Licence SIL OFL 1.1, hébergée avec le site (30 Ko).</p></div>
+    </div>
+    <p style="margin-top:16px">Aucune police chargée depuis Google ou un autre service : rien à déclarer dans le bandeau cookies pour elles.</p>
+  </section>
+
+  <section aria-labelledby="t-herbier">
+    <h2 id="t-herbier">Les illustrations</h2>
+    <p>Dix dessins originaux au trait, tracés pour ce projet, tous avec la même épaisseur de trait quelle que soit leur taille. Ils servent pour les familles, les notes de la pyramide et les emplacements de photos.</p>
+    <ul class="herbier">
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-rose"/></svg>Rose</li>
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-jasmin"/></svg>Jasmin</li>
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-mimosa"/></svg>Mimosa</li>
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-the"/></svg>Thé</li>
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-pivoine"/></svg>Pivoine</li>
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-bergamote"/></svg>Bergamote</li>
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-vetiver"/></svg>Vétiver</li>
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-bois"/></svg>Bois</li>
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-vanille"/></svg>Vanille</li>
+      <li><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-badiane"/></svg>Badiane</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="t-couronne">
+    <h2 id="t-couronne">Le mouvement signature</h2>
+    <div class="sceau-demo">
+      <div class="sceau" aria-hidden="true"><!--COURONNE--><span class="sceau__nom">Maison<br>Belhomme</span></div>
+      <div>
+        <p>À la première visite de l’accueil, la couronne se dessine : les deux tiges d’abord, puis les feuilles du bas vers le haut. Durée mesurée : 1,27 s. Le texte est affiché tout de suite, sans attendre l’animation. Elle ne se rejoue pas aux visites suivantes, et ne joue pas du tout si l’appareil demande de réduire les animations.</p>
+        <p><strong>Cette couronne est provisoire.</strong> Elle sera remplacée par celle du logo, à partir du fichier vectoriel de Maeva. Je ne redessine pas le logo de mémoire.</p>
+        <p><a class="lien-fleche" href="a-accueil.html?couronne">Revoir l’animation sur l’accueil A <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-verifie">
+    <h2 id="t-verifie">Ce qui a été vérifié</h2>
+    <div class="tableau">
+      <table class="mesures">
+        <thead><tr><th scope="col">Point</th><th scope="col">Mesure</th></tr></thead>
+        <tbody>
+          <tr><td>Fiche parfum, premier écran mobile (375 × 667)</td><td>Photo, nom, marque, phrase d’odeur, prix, contenance et bouton visibles sans défiler : bas du bouton à 664 px (A) et 648 px (B).</td></tr>
+          <tr><td>Largeurs 375, 768 et 1440 px</td><td>Aucun défilement horizontal, aucune erreur de script, aucune ressource manquante, sur les 4 pages.</td></tr>
+          <tr><td>Contrastes</td><td>Tous les textes au-dessus de 4,5:1 (niveau AA). Le plus faible : texte secondaire sur fond de planche, 5,6:1.</td></tr>
+          <tr><td>Animation de la couronne</td><td>1,27 s, première visite seulement, désactivée en mouvement réduit.</td></tr>
+          <tr><td>Poids</td><td>Pages de 55 à 80 Ko avant compression, scripts 3 Ko, polices 26 à 81 Ko chacune. Les mesures Lighthouse viendront sur le thème Shopify, à l’étape 3.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-decider">
+    <h2 id="t-decider">Ce qu’il faut décider</h2>
+    <ol class="questions">
+      <li><span>Quelle direction : A « L’herbier » (recommandée), B « Grand format », ou A avec un élément de B (par exemple la frise de la pyramide) ?</span></li>
+      <li><span>Quel accent : rose de mai (recommandé), jasmin ou mimosa ?</span></li>
+      <li><span>Le fichier vectoriel du logo (SVG, PDF ou AI) : il remplacera le nom composé en texte et la couronne provisoire.</span></li>
+    </ol>
+  </section>
+</main>
+<!--ICONES-->
+</body>
+</html>

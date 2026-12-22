@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="fr" class="dir-a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Belhomme, parfumerie à Grasse · Maquette A</title>
+<meta name="description" content="Maquette de la boutique en ligne de Maison Belhomme, parfumerie au 7 rue Amiral de Grasse.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/a.css">
+</head>
+<body>
+<!--ICONES-->
+<!--ILLUSTRATIONS-->
+<!--#inclure entete-a.html-->
+
+<main id="contenu">
+
+  <!-- 1. Qui et où, une grande photo, un bouton vers les parfums -->
+  <section class="ouverture">
+    <div class="conteneur ouverture__grille">
+      <div class="ouverture__texte">
+        <div class="sceau" aria-hidden="true">
+          <!--COURONNE-->
+          <span class="sceau__nom">Maison<br>Belhomme</span>
+        </div>
+        <h1>Une parfumerie dans le vieux Grasse, où Maeva Belhomme vous conseille.</h1>
+        <p class="ouverture__signature">« Une maison douce, engagée et provençale. »</p>
+        <div class="ouverture__actions">
+          <a class="btn" href="a-parfum.html">Découvrir les parfums <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+          <a class="lien-fleche" href="#venir">Venir à la boutique <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+        </div>
+      </div>
+      <figure class="photo ouverture__photo" style="--ratio: 4 / 5">
+        <div class="photo__vide" role="img" aria-label="Photo à fournir : la vitrine de la boutique, vue de la rue Amiral de Grasse">
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-rose"/></svg>
+          <span class="photo__etiquette"><strong>PHOTO À FOURNIR</strong>La vitrine vue de la rue, lumière du matin, la porte ouverte.</span>
+        </div>
+        <figcaption>Planche I. La boutique, 7 rue Amiral de Grasse.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 2. L’entrée par envie -->
+  <section class="section envies" aria-labelledby="t-envies">
+    <div class="conteneur">
+      <p class="surtitre">Par où commencer</p>
+      <h2 id="t-envies">Choisissez une envie, pas une marque.</h2>
+      <ul class="envies__liste">
+        <li><a class="envie" href="#" style="--f: var(--f-frais)">
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-the"/></svg>
+          <span class="envie__nom">Frais</span>
+          <span class="envie__notes">Thé vert, bergamote, agrumes.</span>
+          <span class="envie__quand">Le matin, les jours chauds.</span></a></li>
+        <li><a class="envie" href="#" style="--f: var(--f-floral)">
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-rose"/></svg>
+          <span class="envie__nom">Floral</span>
+          <span class="envie__notes">Rose, jasmin, pivoine, mimosa.</span>
+          <span class="envie__quand">Toute l’année, de jour.</span></a></li>
+        <li><a class="envie" href="#" style="--f: var(--f-boise)">
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-bois"/></svg>
+          <span class="envie__nom">Boisé</span>
+          <span class="envie__notes">Vétiver, cèdre, santal.</span>
+          <span class="envie__quand">L’automne, le soir.</span></a></li>
+        <li><a class="envie" href="#" style="--f: var(--f-gourmand)">
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-vanille"/></svg>
+          <span class="envie__nom">Gourmand</span>
+          <span class="envie__notes">Vanille, miel, amande.</span>
+          <span class="envie__quand">L’hiver, près de la peau.</span></a></li>
+        <li><a class="envie" href="#" style="--f: var(--f-oriental)">
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-badiane"/></svg>
+          <span class="envie__nom">Oriental</span>
+          <span class="envie__notes">Ambre, épices, résines.</span>
+          <span class="envie__quand">Le soir, l’hiver.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. La sélection de Maeva (choisie dans l’admin : une collection « Sélection ») -->
+  <section class="section selection" aria-labelledby="t-selection">
+    <div class="conteneur">
+      <div class="selection__tete">
+        <div>
+          <p class="surtitre">La sélection de Maeva</p>
+          <h2 id="t-selection">Trois parfums à sentir en ce moment.</h2>
+        </div>
+        <a class="lien-fleche" href="#">Tous les parfums <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+      </div>
+
+      <div class="planches">
+        <article class="planche planche--grande">
+          <a class="planche__lien" href="a-parfum.html" aria-label="Thé vert et pivoine, voir la fiche"></a>
+          <div class="planche__visuel">
+            <div class="planche__flacon" role="img" aria-label="Photo du flacon à fournir"><span>Flacon<br>photo à fournir</span></div>
+            <svg class="ill planche__m1" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-the"/></svg>
+            <svg class="ill planche__m2" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-pivoine"/></svg>
+          </div>
+          <div class="planche__legende">
+            <p class="planche__numero">N° 01 · <span style="--f: var(--f-frais)" class="famille">Frais</span></p>
+            <h3>Thé vert &amp; pivoine <span class="demo">DÉMO</span></h3>
+            <p class="planche__marque"><span class="todo">À COMPLÉTER : marque</span></p>
+            <p class="planche__odeur">Un thé vert frais, adouci par la pivoine. Discret au bureau, présent le soir.</p>
+            <p class="planche__prix">00,00 € <span class="todo">PRIX DÉMO</span> · 50 ml</p>
+          </div>
+        </article>
+
+        <article class="planche">
+          <a class="planche__lien" href="a-parfum.html" aria-label="Rose de mai, voir la fiche"></a>
+          <div class="planche__visuel">
+            <div class="planche__flacon" role="img" aria-label="Photo du flacon à fournir"><span>Flacon<br>photo à fournir</span></div>
+            <svg class="ill planche__m1" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-rose"/></svg>
+          </div>
+          <div class="planche__legende">
+            <p class="planche__numero">N° 02 · <span style="--f: var(--f-floral)" class="famille">Floral</span></p>
+            <h3>Rose de mai <span class="demo">DÉMO</span></h3>
+            <p class="planche__marque"><span class="todo">À COMPLÉTER : marque</span></p>
+            <p class="planche__odeur">Une rose fraîche, un peu poudrée. Pour le jour, en toute saison.</p>
+            <p class="planche__prix">00,00 € <span class="todo">PRIX DÉMO</span> · 50 ml</p>
+          </div>
+        </article>
+
+        <article class="planche">
+          <a class="planche__lien" href="a-parfum.html" aria-label="Vétiver et bergamote, voir la fiche"></a>
+          <div class="planche__visuel">
+            <div class="planche__flacon" role="img" aria-label="Photo du flacon à fournir"><span>Flacon<br>photo à fournir</span></div>
+            <svg class="ill planche__m1" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-vetiver"/></svg>
+          </div>
+          <div class="planche__legende">
+            <p class="planche__numero">N° 03 · <span style="--f: var(--f-boise)" class="famille">Boisé</span></p>
+            <h3>Vétiver &amp; bergamote <span class="demo">DÉMO</span></h3>
+            <p class="planche__marque"><span class="todo">À COMPLÉTER : marque</span></p>
+            <p class="planche__odeur">Un vétiver sec, éclairé par la bergamote. Le soir, à l’automne.</p>
+            <p class="planche__prix">00,00 € <span class="todo">PRIX DÉMO</span> · 100 ml</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Trouver mon parfum -->
+  <section class="section quiz" aria-labelledby="t-quiz">
+    <div class="conteneur quiz__grille">
+      <div class="quiz__intro">
+        <p class="surtitre">Trouver mon parfum</p>
+        <h2 id="t-quiz">Cinq questions, trois parfums, et la raison de chacun.</h2>
+        <p>Les questions qu’on vous poserait en boutique : un souvenir, un moment, ce que vous ne supportez pas. Pas d’inscription pour voir le résultat, et un lien pour le partager.</p>
+      </div>
+      <form class="quiz__carte" action="#" aria-label="Aperçu de la première question">
+        <p class="quiz__etape">Question 1 sur 5</p>
+        <fieldset class="choix choix--colonne">
+          <legend>Quel souvenir aimeriez-vous retrouver ?</legend>
+          <label><input type="radio" name="souvenir"><span>Un jardin après la pluie</span></label>
+          <label><input type="radio" name="souvenir"><span>Un bouquet de roses</span></label>
+          <label><input type="radio" name="souvenir"><span>Le thé du matin</span></label>
+          <label><input type="radio" name="souvenir"><span>Un feu de bois</span></label>
+          <label><input type="radio" name="souvenir"><span>Une pâtisserie qui sort du four</span></label>
+        </fieldset>
+        <a class="btn" href="#">Question suivante <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+      </form>
+    </div>
+  </section>
+
+  <!-- 5. La maison -->
+  <section class="section maison" aria-labelledby="t-maison">
+    <div class="conteneur maison__grille">
+      <figure class="photo maison__portrait" style="--ratio: 3 / 4">
+        <div class="photo__vide" role="img" aria-label="Photo à fournir : portrait de Maeva Belhomme dans la boutique">
+          <svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-jasmin"/></svg>
+          <span class="photo__etiquette"><strong>PHOTO À FOURNIR</strong>Maeva derrière le comptoir, de trois quarts, sans pose.</span>
+        </div>
+      </figure>
+      <div class="maison__texte">
+        <p class="surtitre">La maison</p>
+        <h2 id="t-maison">Chaque parfum de la boutique a été choisi par Maeva.</h2>
+        <p>Dites-lui ce que vous aimez, ce que vous ne supportez pas, et quand vous porterez votre parfum. En boutique, ou en ligne : chaque fiche permet de lui écrire ou de l’appeler.</p>
+        <p class="maison__ancien">Anciennement Parfumerie Ambiance Nature, à la même adresse.</p>
+        <p><span class="todo">À COMPLÉTER : ce que « engagée » veut dire ici, en faits vérifiables</span></p>
+        <a class="lien-fleche" href="#">Découvrir la maison <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+      </div>
+      <figure class="photo maison__rue" style="--ratio: 1 / 1">
+        <div class="photo__vide" role="img" aria-label="Photo à fournir : la rue Amiral de Grasse">
+          <span class="photo__etiquette"><strong>PHOTO À FOURNIR</strong>La rue Amiral de Grasse, avec la façade.</span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 6. Venir nous voir -->
+  <section class="section venir" id="venir" aria-labelledby="t-venir">
+    <div class="conteneur venir__grille">
+      <div>
+        <p class="surtitre">Venir nous voir</p>
+        <h2 id="t-venir">7 rue Amiral de Grasse, dans le centre historique.</h2>
+        <p>Vos commandes en ligne peuvent y être retirées gratuitement.</p>
+        <div class="venir__actions">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=43.658167,6.922329"><svg class="ico" aria-hidden="true"><use href="#i-lieu"/></svg>Itinéraire</a>
+          <a class="btn btn--ligne" href="tel:+33493423038"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg>04 93 42 30 38</a>
+        </div>
+        <p class="venir__avis"><a href="https://www.google.com/maps/search/?api=1&amp;query=Maison%20Belhomme%207%20rue%20Amiral%20de%20Grasse%20Grasse">Lire les avis sur Google</a></p>
+      </div>
+      <div class="horaires">
+        <h3>Horaires</h3>
+        <table>
+          <caption class="sr-only">Horaires d’ouverture de la boutique</caption>
+          <tbody>
+            <tr><th scope="row">Lundi</th><td>10 h – 18 h 30</td></tr>
+            <tr><th scope="row">Mardi</th><td>10 h – 18 h 30</td></tr>
+            <tr><th scope="row">Mercredi</th><td>10 h – 18 h 30</td></tr>
+            <tr><th scope="row">Jeudi</th><td>10 h – 18 h 30</td></tr>
+            <tr><th scope="row">Vendredi</th><td>10 h – 18 h 30</td></tr>
+            <tr><th scope="row">Samedi</th><td>10 h – 18 h 30</td></tr>
+            <tr class="ferme"><th scope="row">Dimanche</th><td>Fermé</td></tr>
+          </tbody>
+        </table>
+        <p class="horaires__note"><span class="todo">À COMPLÉTER : horaires des fêtes</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!--#inclure pied.html-->
+<script src="assets/maquette.js" defer></script>
+</body>
+</html>
