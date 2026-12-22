@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maison Belhomme, parfumerie à Grasse</title>
+<meta name="description" content="Parfums, parfums d’ambiance, bougies, savons et huiles essentielles, rue Amiral de Grasse. Retrait gratuit en boutique, livraison en France.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/fraunces-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/boutique.css">
+</head>
+<body>
+<!--ICONES-->
+<!--ILLUSTRATIONS-->
+<!--#inclure entete-v2.html-->
+
+<main id="contenu">
+
+  <section class="une" aria-labelledby="t-une">
+    <div class="une__image">
+      <img src="assets/photos/une-vitrine.jpg" alt="La vitrine de Maison Belhomme : roses suspendues, flacons sous cloche, coffrets et eaux de parfum" width="1060" height="1455" fetchpriority="high">
+      <p class="sceau" aria-hidden="true"><!--COURONNE--><span>Grasse</span></p>
+    </div>
+    <div class="une__texte bande">
+      <p class="une__lieu"><svg class="ico" aria-hidden="true"><use href="#i-lieu"/></svg>Parfumerie familiale, 7 rue Amiral de Grasse</p>
+      <h1 id="t-une">Des parfums choisis un par un, <em>à Grasse.</em></h1>
+      <p class="une__chapo">Parfums, parfums d’ambiance, bougies, savons et huiles essentielles : retrouvez en ligne la boutique de Maeva Belhomme. Retrait gratuit sur place, ou livraison chez vous.</p>
+      <div class="une__actions">
+        <a class="btn btn--rose" href="#selection">Voir la sélection <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+        <a class="fleche" href="#trouver">Trouver mon parfum <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="assure bande" aria-label="Nos engagements de service">
+    <ul class="cadre">
+      <li><svg class="ico" aria-hidden="true"><use href="#i-boutique"/></svg><span><strong>Retrait gratuit</strong><span>à la boutique de Grasse</span></span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg><span><strong>Conseil de Maeva</strong><span>par téléphone ou par écrit</span></span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-colis"/></svg><span><strong>Livraison en France</strong><span>par la route <span class="todo">À COMPLÉTER : délai et prix</span></span></span></li>
+      <li><svg class="ico" aria-hidden="true"><use href="#i-retour"/></svg><span><strong>14 jours</strong><span>pour changer d’avis</span></span></li>
+    </ul>
+  </section>
+
+  <section class="section bande" id="rayons" aria-labelledby="t-rayons">
+    <div class="cadre">
+      <div class="tete"><div><p class="sur">Les rayons</p><h2 id="t-rayons">Toute la boutique, en ligne</h2></div></div>
+      <ul class="cats">
+        <li><a class="cat" href="#selection"><img src="assets/photos/r-parfums.jpg" alt="" width="700" height="875" loading="lazy" decoding="async"><span class="cat__nom">Parfums <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></span></a></li>
+        <li><a class="cat" href="#selection"><img src="assets/photos/r-ambiance.jpg" alt="" width="700" height="875" loading="lazy" decoding="async"><span class="cat__nom">Ambiance et bougies <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></span></a></li>
+        <li><a class="cat" href="#selection"><img src="assets/photos/r-savons.jpg" alt="" width="700" height="875" loading="lazy" decoding="async"><span class="cat__nom">Savonnerie <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></span></a></li>
+        <li><a class="cat" href="#selection"><img src="assets/photos/r-huiles.jpg" alt="" width="700" height="875" loading="lazy" decoding="async"><span class="cat__nom">Huiles essentielles <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section bande" id="selection" aria-labelledby="t-selection" style="padding-top:0">
+    <div class="cadre">
+      <div class="tete">
+        <div>
+          <p class="sur">En ce moment à la boutique</p>
+          <h2 id="t-selection">La sélection de Maeva</h2>
+        </div>
+        <a class="fleche" href="#">Tout voir <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+      </div>
+      <div class="filtres" role="group" aria-label="Filtrer par rayon">
+        <button type="button" data-filtre="tous" aria-pressed="true" style="--pt:none">Tout</button>
+        <button type="button" data-filtre="ambiance" aria-pressed="false" style="--f:#B9677D">Parfums d’ambiance</button>
+        <button type="button" data-filtre="bougie" aria-pressed="false" style="--f:#C9A46A">Bougies</button>
+        <button type="button" data-filtre="parfum" aria-pressed="false" style="--f:#7B5E43">Eaux de parfum</button>
+        <button type="button" data-filtre="savon" aria-pressed="false" style="--f:#8FA07E">Savons</button>
+        <button type="button" data-filtre="huile" aria-pressed="false" style="--f:#5F7A55">Huiles essentielles</button>
+        <button type="button" data-filtre="offrir" aria-pressed="false" style="--f:#A3294F">À offrir</button>
+      </div>
+      <ul class="grille">
+<!--#cartes tous-->
+      </ul>
+      <p class="grille__note">Noms relevés sur les photos de la boutique. Prix lus sur les cadres quand ils sont lisibles (parfum d’ambiance 39 € les 100 ml, 139 € les 500 ml ; eau de parfum dès 49 € ; savon 5,50 €), sinon provisoires. <span class="todo">À CONFIRMER PAR MAEVA : liste, prix et photos détourées</span></p>
+    </div>
+  </section>
+
+  <section class="section recit recit--creme bande" aria-labelledby="t-local">
+    <div class="cadre">
+      <figure class="photo"><img src="assets/photos/savons-artisanal.jpg" alt="Savons sur corde suspendus devant l’affiche « Fabrication locale et artisanale »" width="1000" height="579" loading="lazy" decoding="async"></figure>
+      <div>
+        <p class="sur">Fabrication locale et artisanale</p>
+        <h2 id="t-local">Des savons, des bougies et des parfums d’ambiance à l’étiquette de la maison</h2>
+        <p>Savons sur corde, bougies sous cloche, diffuseurs à fleur de bois : à la boutique, beaucoup de produits portent l’étiquette Maison Belhomme, Grasse. <span class="todo">À CONFIRMER : qui fabrique quoi, et où</span></p>
+        <a class="fleche" href="#selection">Découvrir les savons <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section recit recit--inverse bande" id="offrir" aria-labelledby="t-offrir">
+    <div class="cadre">
+      <figure class="photo"><img src="assets/photos/coffrets.jpg" alt="Trois coffrets Maison Belhomme à anse, avec un parfum d’ambiance visible par la fenêtre" width="1100" height="1092" loading="lazy" decoding="async"></figure>
+      <div>
+        <p class="sur">Offrir</p>
+        <h2 id="t-offrir">Un coffret prêt à offrir, avec son anse</h2>
+        <p>Les parfums d’ambiance existent en coffret à l’enseigne de la maison : on voit le flacon par la fenêtre, il n’y a plus qu’à le tendre. Vous ne savez pas lequel choisir ? Décrivez la personne à Maeva, elle vous conseille. <span class="todo">À COMPLÉTER : emballage cadeau, mot personnalisé, carte cadeau</span></p>
+        <div class="lieu__actions">
+          <a class="btn" href="#selection">Voir les coffrets <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+          <a class="btn btn--clair" href="tel:+33493423038"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg>Demander conseil</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section quiz bande" id="trouver" aria-labelledby="t-quiz">
+    <div class="cadre">
+      <div>
+        <p class="sur">Trouver mon parfum</p>
+        <h2 id="t-quiz">Vous hésitez entre deux senteurs ?</h2>
+        <p>Cinq questions, celles que Maeva vous poserait en boutique. Vous obtenez trois suggestions et la raison de chacune. Sans inscription, avec un lien à partager si quelqu’un veut vous l’offrir.</p>
+        <a class="btn" href="#">Commencer <svg class="ico" aria-hidden="true"><use href="#i-fleche"/></svg></a>
+      </div>
+      <div class="quiz__carte">
+        <p class="quiz__etape"><span>Question 1 sur 5</span><span>1 minute</span></p>
+        <div class="quiz__barre" aria-hidden="true"><i></i></div>
+        <p class="quiz__q">Quelle odeur aimeriez-vous retrouver chez vous ?</p>
+        <div class="reponses">
+          <a href="#"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-the"/></svg>Un jardin après la pluie</a>
+          <a href="#"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-rose"/></svg>Un bouquet de roses</a>
+          <a href="#"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-bergamote"/></svg>Des agrumes au soleil</a>
+          <a href="#"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-bois"/></svg>Un feu de bois</a>
+          <a href="#"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-vanille"/></svg>Une pâtisserie</a>
+          <a href="#"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-pivoine"/></svg>Des fleurs fraîches</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bande" aria-labelledby="t-matieres">
+    <div class="cadre">
+      <div class="tete"><div><p class="sur">Par senteur</p><h2 id="t-matieres">Partez d’une fleur, d’un fruit, d’un bois</h2></div></div>
+      <ul class="matieres">
+        <li><a href="#"><span class="rond" style="--fond:#F4E4E6"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-rose"/></svg></span>Rose</a></li>
+        <li><a href="#"><span class="rond" style="--fond:#F3E2E0"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-pivoine"/></svg></span>Pivoine</a></li>
+        <li><a href="#"><span class="rond" style="--fond:#F2E5D6"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-vanille"/></svg></span>Vanille</a></li>
+        <li><a href="#"><span class="rond" style="--fond:#EEF0DC"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-bergamote"/></svg></span>Bergamote</a></li>
+        <li><a href="#"><span class="rond" style="--fond:#F2EDE1"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-jasmin"/></svg></span>Jasmin</a></li>
+        <li><a href="#"><span class="rond" style="--fond:#F6EDCF"><svg class="ill" viewBox="0 0 120 120" aria-hidden="true"><use href="#ill-mimosa"/></svg></span>Mimosa</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section lieu bande" id="boutique" aria-labelledby="t-lieu" style="padding-top:0">
+    <div class="cadre">
+      <figure class="photo"><img src="assets/photos/facade.jpg" alt="La devanture de Maison Belhomme, volets bleus et façade ocre, rue Amiral de Grasse" width="1100" height="1094" loading="lazy" decoding="async"><figcaption>7 rue Amiral de Grasse</figcaption></figure>
+      <div>
+        <p class="sur">La boutique</p>
+        <h2 id="t-lieu">Venez sentir les parfums à Grasse</h2>
+        <p>Dans le centre historique, derrière la devanture crème aux volets bleus. Vos commandes en ligne peuvent y être retirées gratuitement. Anciennement Parfumerie Ambiance Nature, à la même adresse.</p>
+        <table class="horaires">
+          <caption class="sr-only">Horaires d’ouverture</caption>
+          <tbody>
+            <tr><th scope="row">Lundi au samedi</th><td>10 h – 18 h 30</td></tr>
+            <tr class="ferme"><th scope="row">Dimanche</th><td>Fermé</td></tr>
+          </tbody>
+        </table>
+        <div class="lieu__actions">
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=43.658167,6.922329"><svg class="ico" aria-hidden="true"><use href="#i-lieu"/></svg>Itinéraire</a>
+          <a class="btn btn--clair" href="tel:+33493423038"><svg class="ico" aria-hidden="true"><use href="#i-tel"/></svg>04 93 42 30 38</a>
+        </div>
+        <p style="margin-top:16px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Maison%20Belhomme%207%20rue%20Amiral%20de%20Grasse%20Grasse">Lire les avis sur Google</a> <span class="todo">À COMPLÉTER : horaires des fêtes</span></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!--#inclure pied-v2.html-->
+<script src="assets/boutique.js" defer></script>
+</body>
+</html>
